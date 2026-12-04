@@ -1,0 +1,9 @@
+{
+  "name": "address-precheck",
+  "version": "0.1.0",
+  "description": "Check Brazilian address CSVs before they go to a geocoding API",
+  "type": "module",
+  "bin": { "address-precheck": "src/cli.mjs" },
+  "scripts": { "test": "node --test test/" },
+  "license": "MIT"
+}

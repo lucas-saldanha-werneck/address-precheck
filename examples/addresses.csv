@@ -1,0 +1,11 @@
+id,address,city,uf,cep
+1,"Av. Rio Branco, 1",Rio de Janeiro,RJ,20040-008
+2,Avenida Rio Branco 1,Rio de Janeiro,RJ,20040008
+3,"R. da Consolação, 2000",São Paulo,SP,01302-001
+4,Rua da Consolacao 2000,Sao Paulo,SP,
+5,"Rua das Flores, 10",Curitiba,PR,01310-100
+6,"Rua Sem Número",Belo Horizonte,MG,30110-000
+7,"Pç. da Sé, 1",São Paulo,XX,01001-000
+8,,Recife,PE,50030-230
+9,"Av. Beira Mar, 500",Fortaleza,CE,6082-020
+10,"SQS 308 Bloco A, 1",Brasília,DF,70747-010
